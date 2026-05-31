@@ -154,3 +154,4 @@ Summer Project 2026
 ## 📄 License
 
 MIT License — free to use, modify, and share.
+"# qm-solver" 

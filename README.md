@@ -1,4 +1,6 @@
 # ⚛️ QM Solver — 1D Quantum Mechanics Numerical Solver
+[![Open in nbviewer](https://img.shields.io/badge/render-nbviewer-orange?logo=jupyter)](https://nbviewer.org/github/suparmandeep/qm-solver/blob/main/QM_Solver_Tutorial.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/suparmandeep/qm-solver/blob/main/QM_Solver_Tutorial.ipynb)
 
 A Python toolkit that numerically solves the **1D time-independent Schrödinger equation** using the finite difference method. Built as a summer project at IISER Kolkata.
 

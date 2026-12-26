@@ -12,11 +12,11 @@ $$-\frac{\hbar^2}{2m}\frac{d^2\psi}{dx^2} + V(x)\psi(x) = E\psi(x)$$
 
 | Harmonic Oscillator | Double Well Tunneling |
 |---|---|
-| ![Harmonic Oscillator](results/02_harmonic_oscillator.png) | ![Double Well](results/04b_double_well_tunneling.png) |
+| ![Harmonic Oscillator](02_harmonic_oscillator.png) | ![Double Well](04b_double_well_tunneling.png) |
 
 | Morse Potential | Kronig-Penney Band Structure |
 |---|---|
-| ![Morse](results/04a_morse_summary.png) | ![KP](results/04e_kp_band_structure.png) |
+| ![Morse](04a_morse_summary.png) | ![KP](04e_kp_band_structure.png) |
 
 ---
 
